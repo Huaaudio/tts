@@ -83,8 +83,7 @@ def main():
     with st.sidebar:
         st.header("配置")
         
-        #api_key = st.text_input("MiniMax API Key", type="password", help="请输入你的 API Key (Bearer Token)")
-        api_key= r"sk-api-xDiyj4lBVS5tWstv4XGCwAkhm9P1rZHyEx-R3aY6QcvQh9LA1RHFbYY_Y-rKKFp3uYO7R-mlS3SYWowHbBCTR781jZ1EVpi7W8pydULxZ9lqU4GRzfuNco4"
+        api_key = st.text_input("MiniMax API Key", type="password", help="请输入你的 API Key (Bearer Token)")
         if not api_key:
             st.warning("请先输入 API Key 以使用功能。")
 
