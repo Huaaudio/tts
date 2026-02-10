@@ -108,7 +108,7 @@ def main():
     text_input = st.text_area(
         "输入文本 (支持中英文)", 
         height=150, 
-        value="The real danger is not that computers start thinking like people, but that people start thinking like computers."
+        value="出家人尘缘已断，金海尽干，长老他为何偏偏放不下一件衣裳？"
     )
 
     if st.button("生成语音", type="primary"):
